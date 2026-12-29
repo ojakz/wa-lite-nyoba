@@ -1,0 +1,1 @@
+{"name":"wa-lite-unofficial","version":"0.1.0","private":true,"scripts":{"tauri":"tauri","build":"tauri build --bundles nsis"},"devDependencies":{"@tauri-apps/cli":"^2.0.0"}}
