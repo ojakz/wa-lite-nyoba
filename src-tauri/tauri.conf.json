@@ -1,0 +1,9 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "WA Lite",
+  "version": "0.1.0",
+  "identifier": "io.walite.unofficial",
+  "build": { "frontendDist": "../frontend" },
+  "app": { "windows": [], "withGlobalTauri": false, "security": { "capabilities": [] } },
+  "bundle": { "active": true, "targets": ["nsis"], "icon": ["icons/icon.ico", "icons/icon.png"], "windows": { "webviewInstallMode": { "type": "downloadBootstrapper", "silent": true } } }
+}
